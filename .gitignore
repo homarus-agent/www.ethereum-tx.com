@@ -1,0 +1,28 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.idea/
+*.swp
+*.swo
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Dependencies and common frontend output
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Local Ethereum development artifacts
+artifacts/
+cache/
+typechain-types/
